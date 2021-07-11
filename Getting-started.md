@@ -18,7 +18,8 @@ Note: I recommend wheels root to be higher than lowest point of vehicle collisio
 ---
 ---
 # Data assets 
-- In this plugin we handle data using data assets (to be re-used  in similar vehicles and to replace them safely in runtime ) .Each vehicle needs one data asset for engine  and one for each wheel type (like steer wheel and drive wheel).
+- In this plugin we handle data using data assets (to be re-used  in similar vehicles and to replace them safely in runtime ) .Each vehicle needs one data asset for engine  and one for each wheel type (like steer wheel and drive wheel).  
+Note : Each Data asset is around 2kb .  
 Create data assets from `ModularVehicleData` and `ModularVehicleWheelData` .  
 ![](https://github.com/irajsb/ModularVehicleDocs/blob/master/Images/CreatingDataAssets.png)
 
